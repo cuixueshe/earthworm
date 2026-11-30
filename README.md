@@ -1,6 +1,12 @@
 <div align="center">
   <img alt="Earthworm" width="120" height="120" src="./assets/logo/logo-1000.png">
   <h1>Earthworm</h1>
+  <p>Open-source English whole-sentence typing prototype (<code>AGPL-3.0</code>)</p>
+  <p>
+    Looking for a hosted product by the same team? Visit Julebu (Chinese UI · for Chinese-speaking learners):
+    <a href="https://julebu.co/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=hero">julebu.co</a> (China) ·
+    <a href="https://julebu.ai/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=hero">julebu.ai</a> (Global)
+  </p>
   <span>English | <a href="./README.zh-CN.md">中文</a></span>
 </div>
 
@@ -13,22 +19,27 @@
 
 **Earthworm** is an open-source (`AGPL-3.0`) English-learning web app built around **active whole-sentence typing and dictation**—helping learners who recognize isolated words finally build and output complete English sentences like playing a game.
 
-### 🌱 Looking for the actively maintained online platform? Meet **Julebu (句乐部)**
+### 🌱 Looking for a hosted platform without self-hosting? Meet **Julebu (句乐部)**
 
-Earthworm is the open-source prototype where our journey started in 2023. Today, the same lean team actively develops and operates **[Julebu](https://julebu.ai)** (International: [julebu.ai](https://julebu.ai) · China: [julebu.co](https://julebu.co)), a commercial, browser-based (**Freemium**) English-learning platform built on the same whole-sentence active-recall philosophy with major upgrades:
+Earthworm is the open-source prototype where our journey started in 2023. Today, the same lean team independently develops and operates **Julebu** — a separate commercial, browser-based (**Freemium**) English-learning platform (China: [julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=intro) · Global: [julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=intro), **both currently provide a Chinese UI for Chinese-speaking learners**):
 
-| Capability | Earthworm (This Repo · Open Source) | Julebu (`julebu.ai` / `julebu.co` · Hosted Platform) |
+| Capability | Earthworm (This Repo · Open Source) | Julebu (`julebu.co` / `julebu.ai` · Commercial Platform) |
 | --- | --- | --- |
-| **License & Hosting** | `AGPL-3.0` open-source, self-hosted via Docker | Proprietary commercial web app / PWA (no install needed) |
+| **License & Hosting** | `AGPL-3.0` open-source, self-hosted via Docker | Independently rewritten proprietary web app / PWA (no install needed) |
 | **Core Practice** | Whole-sentence typing & translation drills | **6 modes**: translation typing, dictation, phoneme-level speaking evaluation, reading, 100LS video watching (single-sentence loop & subtitle toggling), and passive listening |
-| **Media & Courses** | Basic text sentence packs | **5 media types** (text, audio/podcasts, music, video, photos) & 1,000+ ready-made courses |
-| **Custom Course Editor** | Manual setup | Import **YouTube videos**, local MP3/MP4 (waveform slicing), articles, textbook/exam photos (OCR), and Chrome web clippings into interactive sentence drills |
-| **Memory & AI Tutor** | Basic repetition | Built-in **FSRS spaced repetition**, 15 syntactic component highlights + interactive dependency trees, in-context AI tutor, and Anki/PDF/Word/Excel export |
-| **Pricing** | Free (self-hosted) | **Freemium** — free tier + no-card 3-day trial; paid plans from `$12.99/mo` (`julebu.ai`) or `¥39/mo` (`julebu.co`) |
+| **Media & Courses** | Basic text sentence packs | **5 media types** (text, audio/podcasts, music, video, photos); **1,000+ courses** on CN (`julebu.co`), live catalog on Global (`julebu.ai`) |
+| **Custom Course Editor** | Manual setup | **Pro+ tier**: import **Bilibili / Douyin links** (CN) or **YouTube** (Global, via Chrome/Edge extension, diamond-billed), local MP3/MP4 (waveform slicing), articles, photos (OCR), and browser web clippings into interactive drills |
+| **Memory & AI Tutor** | Basic repetition | Built-in **FSRS spaced repetition**, 15 syntactic component highlights + interactive dependency trees, in-context AI tutor (**Pro+**, diamond-billed), and 9-format vocabulary export incl. Anki (**Pro & above**) |
+| **Pricing** | Free (self-hosted) | **Freemium** — free courses & basic review + no-card 3-day trial (CN new accounts; Global email-registered new accounts); **Pro / Pro+** paid plans — see [julebu.co/docs/plans](https://julebu.co/docs/plans?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=plans) (CN) or [julebu.ai/docs/plans/](https://julebu.ai/docs/plans/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=plans) (Global) |
 
-> **Clarification:** Earthworm (`cuixueshe/earthworm`) remains open-source under `AGPL-3.0` for self-hosting and learning. **Julebu (`julebu.ai` / `julebu.co`)** is the separate commercial hosted service operated by the original creator and team—not a free open-source mirror.
+> **Clarification:** Earthworm (`cuixueshe/earthworm`) remains open-source under `AGPL-3.0` for self-hosting and learning. **Julebu** (China: https://julebu.co, operated by 北京句乐部科技有限公司 · Global: https://julebu.ai, operated by Julebu Labs, LLC) is an independently rewritten proprietary commercial platform built by the original creator and team—not a free open-source mirror. Accounts and subscriptions on `julebu.co` and `julebu.ai` are separate.
 
 ## 🚀 How To Start?
+
+> [!TIP]
+> **Just want to practice English without setting up Docker, Postgres, Redis, and Logto?**
+> Try **Julebu** (a separate commercial platform built by our team; Chinese interface, free courses + no-card 3-day trial):
+> [julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=deploy_tip) (China) · [julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=deploy_tip) (Global)
 
 **The mentioned operations below are based on the root directory of the current project, please be attentive to ensure there are no errors!**
 
@@ -209,6 +220,14 @@ pnpm docs:dev
 ```
 
 ## ❓ FAQ
+
+### Where did the old online demo site (`earthworm.cuixueshe.com`) go?
+
+The old Earthworm demo site has been retired. If you prefer an online browser-based platform without self-hosting, visit **Julebu** (Chinese UI · for Chinese-speaking learners): [julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=faq) (China) or [julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_en&utm_campaign=earthworm&utm_content=faq) (Global).
+
+### What is the licensing boundary between Earthworm and Julebu?
+
+This repository (`cuixueshe/earthworm`) is licensed under `AGPL-3.0` for self-hosting and open-source use. **Julebu** (`julebu.co` / `julebu.ai`) is an independently rewritten proprietary commercial platform operated by the original team, and is not covered by Earthworm's `AGPL-3.0` license.
 
 ### Database connection failed
 

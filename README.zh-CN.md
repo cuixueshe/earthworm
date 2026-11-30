@@ -1,6 +1,12 @@
 <div align="center">
   <img alt="Earthworm" width="120" height="120" src="./assets/logo/logo-1000.png">
   <h1>Earthworm</h1>
+  <p>开源整句打字学英语原型（<code>AGPL-3.0</code>）</p>
+  <p>
+    想免部署在线练习？访问原作者团队另行打造的商业化平台句乐部：
+    <a href="https://julebu.co/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=hero">julebu.co</a>（国内站）·
+    <a href="https://julebu.ai/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=hero">julebu.ai</a>（国际站）
+  </p>
   <span>中文 | <a href="./README.md">English</a></span>
 </div>
 
@@ -13,23 +19,29 @@
 
 **Earthworm** 是一个开源（`AGPL-3.0`）的英语学习项目，核心采用**「连词成句」的整句打字与听写练习法**，帮助背过不少单词却写不出、说不出完整句子的学习者，像玩游戏一样练出整句输出能力。
 
-### 🌱 想直接在线使用最新完整版？欢迎访问 **句乐部（Julebu）**
+### 🌱 想免部署直接在线练习？欢迎了解 **句乐部（Julebu）**
 
-Earthworm 是我们 2023 年起步的开源原型。现在，原班精悍团队持续迭代并运营商业化在线学习平台 **句乐部（Julebu）**：
-- **国内站（CN）**：[https://julebu.co](https://julebu.co)（微信登录与人民币结算，月付 ¥39 起，含免费课程与体验会员）
-- **国际站（Global）**：[https://julebu.ai](https://julebu.ai)（海外加速与 Stripe 美元结算，月付 `$12.99` 起，含免费版与免绑卡 3 天体验）
+Earthworm 是我们 2023 年起步的开源原型。现在，原作者团队另行独立开发并运营商业化在线学习平台 **句乐部（Julebu）**：
+- **国内站（CN）**：[julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=intro)（微信登录与人民币结算，免费课程包完整可学 + 新人免绑卡 3 天体验，分 Pro / Pro+ 档位，价格见[国内站套餐页](https://julebu.co/docs/plans?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans)）
+- **国际站（Global）**：[julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=intro)（海外独立部署与 Stripe 美元结算，当前为中文界面，含免费版 + 带邮箱新账号免绑卡 3 天体验，分 Pro / Pro+ 档位，价格见[国际站套餐页](https://julebu.ai/docs/plans/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans)）
 
-| 维度 | Earthworm（本仓库 · 开源原型） | 句乐部 Julebu（`julebu.co` / `julebu.ai` · 商业在线版） |
+| 维度 | Earthworm（本仓库 · 开源原型） | 句乐部 Julebu（`julebu.co` / `julebu.ai` · 商业在线平台） |
 | --- | --- | --- |
-| **协议与形态** | `AGPL-3.0` 开源，需自行 Docker 部署 | 商业化闭源平台，浏览器打开即用（支持电脑 / 平板 / 手机 PWA） |
+| **协议与形态** | `AGPL-3.0` 开源，需自行 Docker 部署 | 独立重写的商业化闭源平台，浏览器打开即用（支持电脑 / 平板 / 手机 PWA） |
 | **学习模式** | 基础整句中译英打字练习 | **6 种模式**：中译英打字、盲打听写、音素级口语评测、阅读、观看（单句循环 / 双语字幕切换，适配 100LS 看美剧）、听力 |
-| **课型与内容** | 基础文本句子包 | **5 种课型**（文字、音频/播客、音乐、视频、图片）与 1,000+ 官方及社区课程包 |
-| **编辑端自制课** | 需自行维护数据 | 支持导入 **YouTube/在线视频、本地 MP3/MP4 声波切句、文章、拍照 OCR、Chrome 划词** 一键做成交互课程 |
-| **复习与 AI 辅导** | 基础复习 | 内置 **FSRS 间隔复习**、15 种句子成分高亮与交互式依存树、随堂上下文 AI 助手、生词本 9 种格式导出（含 Anki） |
+| **课型与内容** | 基础文本句子包 | **5 种课型**（文字、音频/播客、音乐、视频、图片）；国内站 **1,000+ 套**课程包，国际站以商城已上架课程为准 |
+| **编辑端自制课** | 需自行维护数据 | **Pro+ 解锁**：国内站支持导入 **B 站 / 抖音链接**，国际站支持 **YouTube（需 Chrome/Edge 扩展，按量扣钻）**，另支持本地 MP3/MP4 声波切句、文章、拍照 OCR 与浏览器划词制课 |
+| **复习与 AI 辅导** | 基础复习 | 内置 **FSRS 间隔复习**、15 种句子成分高亮与交互式依存树、随堂上下文 AI 私教（**Pro+ 专属，按钻计费**）、生词本 9 种格式导出含 Anki（**Pro 及以上**） |
+| **价格与免费范围** | 免费（自托管） | **Freemium**（免费课包 + 基础复习 + 免绑卡 3 天体验）；Pro / Pro+ 付费档价格详见[国内站套餐页](https://julebu.co/docs/plans?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans)与[国际站套餐页](https://julebu.ai/docs/plans/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans) |
 
-> **说明**：本仓库 `Earthworm` 继续按 `AGPL-3.0` 开放自托管；**句乐部（`julebu.co` / `julebu.ai`）** 是原作者团队独立运营的商业化在线版本（Freemium，提供免费课程包与付费会员）。
+> **说明**：本仓库 `Earthworm` 继续按 `AGPL-3.0` 开放自托管；**句乐部**（国内站 https://julebu.co ，北京句乐部科技有限公司运营 · 国际站 https://julebu.ai ，Julebu Labs, LLC 运营）是原作者团队完全独立重写并运营的商业化闭源在线平台（Freemium，非免费开源镜像）。国内站与国际站账号及会员互不通用。
 
 ## 🚀 如何开始？
+
+> [!TIP]
+> **只想学英语、不想折腾 Docker / Postgres / Redis / Logto 本地部署？**
+> 可直接使用原作者团队另行打造的商业化在线平台 **句乐部**（含免费课程包 + 免绑卡 3 天体验）：
+> [julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=deploy_tip)（国内站）· [julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=deploy_tip)（国际站）
 
 **以下所有相关操作都基于项目根目录位置，请注意检查不要出错！**
 
@@ -210,6 +222,14 @@ pnpm docs:dev
 ```
 
 ## ❓ 常见问题解答
+
+### 原来的在线演示站（`earthworm.cuixueshe.com`）去哪了？
+
+原 Earthworm 在线演示站已停止运营。如果想直接在线练习，欢迎使用原作者团队另行独立开发的商业化平台 **句乐部**：[julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=faq)（国内站）或 [julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=faq)（国际站）。
+
+### Earthworm 和句乐部的协议边界是什么？
+
+本仓库 `cuixueshe/earthworm` 继续采用 `AGPL-3.0` 开源协议，开放自托管与学习使用；**句乐部**（`julebu.co` / `julebu.ai`）是原作者团队完全独立重写的商业化闭源在线平台，与本仓库源码分属不同代码库。
 
 ### 数据库连接不上
 
