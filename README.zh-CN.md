@@ -15,26 +15,29 @@
   <a href="https://hellogithub.com/repository/9433615761f548cf9648434c670cd85b" target="_blank"><img src="https://abroad.hellogithub.com/v1/widgets/recommend.svg?rid=9433615761f548cf9648434c670cd85b&claim_uid=249cPWvjfNmU7dp" alt="Featured｜HelloGitHub" style="width: 250px; height: 54px;" width="250" height="54" /></a>
 </div>
 
-## ⚡ 介绍
+## ⚡ 介绍：从开源原型 Earthworm 到完整进化版「句乐部」
 
-**Earthworm** 是一个开源（`AGPL-3.0`）的英语学习项目，核心采用**「连词成句」的整句打字与听写练习法**，帮助背过不少单词却写不出、说不出完整句子的学习者，像玩游戏一样练出整句输出能力。
+**Earthworm** 是创始人阿崔 2023 年在 B 站直播写出来的开源英语学习原型（`AGPL-3.0`，1.1 万+ Star），最初只做了一件事：在电脑上通过**「连词成句」的纯文字打字**，帮背过单词却写不出整句的人建立造句手感（需自行通过 Docker 本地部署并准备材料）。
 
-### 🌱 想免部署直接在线练习？欢迎了解 **句乐部（Julebu）**
+### 🌱 只想直接练好英语、不想自己折腾部署？欢迎体验完整进化版 **句乐部（Julebu）**
 
-Earthworm 是我们 2023 年起步的开源原型。现在，原作者团队另行独立开发并运营商业化在线学习平台 **句乐部（Julebu）**：
-- **国内站（CN）**：[julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=intro)（微信登录与人民币结算，免费课程包完整可学 + 新人免绑卡 3 天体验，分 Pro / Pro+ 档位，价格见[国内站套餐页](https://julebu.co/docs/plans?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans)）
-- **国际站（Global）**：[julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=intro)（海外独立部署与 Stripe 美元结算，当前为中文界面，含免费版 + 带邮箱新账号免绑卡 3 天体验，分 Pro / Pro+ 档位，价格见[国际站套餐页](https://julebu.ai/docs/plans/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans)）
+过去两年，阿崔团队全职独立重写了正式版在线平台 **[句乐部](https://julebu.co/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=intro)**（已取得独立计算机软件著作权，官网披露累计 **80 万+ 注册用户、4,500 万+ 次练习完成**）——免下载免部署，打开浏览器就能免费开练，把早期的单一纯文字打字，升级成了**「像打音游一样上瘾的听说读写 + AI 陪练全闭环」**：
 
-| 维度 | Earthworm（本仓库 · 开源原型） | 句乐部 Julebu（`julebu.co` / `julebu.ai` · 商业在线平台） |
+| 进化维度 | Earthworm（本仓库 · 2023 开源原型） | 句乐部 Julebu（`julebu.co` / `julebu.ai` · 原作者团队独立重写正式版） |
 | --- | --- | --- |
-| **协议与形态** | `AGPL-3.0` 开源，需自行 Docker 部署 | 独立重写的商业化闭源平台，浏览器打开即用（支持电脑 / 平板 / 手机 PWA） |
-| **学习模式** | 基础整句中译英打字练习 | **6 种模式**：中译英打字、盲打听写、音素级口语评测、阅读、观看（单句循环 / 双语字幕切换，适配 100LS 看美剧）、听力 |
-| **课型与内容** | 基础文本句子包 | **5 种课型**（文字、音频/播客、音乐、视频、图片）；国内站 **1,000+ 套**课程包，国际站以商城已上架课程为准 |
-| **编辑端自制课** | 需自行维护数据 | **Pro+ 解锁**：国内站支持导入 **B 站 / 抖音链接**，国际站支持 **YouTube（需 Chrome/Edge 扩展，按量扣钻）**，另支持本地 MP3/MP4 声波切句、文章、拍照 OCR 与浏览器划词制课 |
-| **复习与 AI 辅导** | 基础复习 | 内置 **FSRS 间隔复习**、15 种句子成分高亮与交互式依存树、随堂上下文 AI 私教（**Pro+ 专属，按钻计费**）、生词本 9 种格式导出含 Anki（**Pro 及以上**） |
-| **价格与免费范围** | 免费（自托管） | **Freemium**（免费课包 + 基础复习 + 免绑卡 3 天体验）；Pro / Pro+ 付费档价格详见[国内站套餐页](https://julebu.co/docs/plans?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans)与[国际站套餐页](https://julebu.ai/docs/plans/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans) |
+| **1. 五种课型与听说读写闭环** | 仅限电脑端纯文字句子中译英打字 | **文字、音频、英文歌、美剧视频、看图学词** 5 种课型随意切：支持「单词 → 短语 → 整句」小步热身、**15 种句子成分高亮与交互式依存树**、看答案跟敲；同一课可切**盲听打字听写**、免动手的**「盲听 → 0.7x 慢听 → 字幕」连读弱读精听**，以及支持单句循环、一键遮挡硬字幕的 **100LS 看剧精听模式** |
+| **2. 音素级纠音 + AI 自由对话 + 私教** | 无口语评分与 AI 对练，仅对照文字答案 | **逐词逐音素 AI 发音评测**（标出具体哪个词、哪个元音辅音没读准；**全档免钻**：免费 5 次/天、Pro 100 次/天、体验 200 次/天、Pro+ 与永久 1,000 次/天，用完仍可录音自听）+ 内置独立的 **AI 场景口语自由对话** + 卡壳随时问的**随堂上下文 AI 私教**（Pro+ 专属，按钻计费），并支持接入**桌面 AI Agent** 查学情错题、定制加练课 |
+| **3. 上千套现成好课 + 万物一键做成课** | 仅基础示例课，需自行维护数据库 | 先做 **3 分钟免登录词汇量 / 语法时态诊断**按水平选课（国内站 **1,000+ 套**现成课包，涵盖零基础、中小学新课标同步、四六级/考研/雅思/PTE、职场商务与影视音乐；国际站已上架 **260+ 套**）；**Pro+ 编辑端**支持将**课本试卷拍照 OCR、英文外刊、本地 MP3/MP4 声波切句、网页划词**，以及国内 **B 站 / 抖音链接**、国际站 **YouTube（Chrome/Edge 扩展）** 自动拆句对时间轴生成专属闯关课（**会员到期后自建课仍可继续练**） |
+| **4. 音游级上瘾反馈 + FSRS 自动防遗忘** | 基础单机复习，需靠毅力坚持 | 清脆节奏按键音、连击 Combo、**C 到 SSS 通关评级**、学习小组与**好友多人实时 PK 对战**，让人忍不住“再来一局”；内置 **FSRS 科学间隔重复算法** + 错题本 + **免费不限量生词本**（Pro 及以上支持含 Anki 在内 9 种格式导出），快忘的句子系统自动算好时间推给你 |
+| **5. 电脑 / 手机 / 平板 4 设备接力** | 需自行部署 Docker / Postgres / Redis 服务 | 免安装打开网页即玩（支持 PWA）；电脑敲实体键盘最爽，手机与平板浏览器自带**专属英文软键盘**（防中文输入法联想干扰），最多 **4 台设备同时在线**、进度实时同步 |
+| **6. 零门槛免费边界与透明标准价** | 开源代码免费自托管（`AGPL-3.0`） | **网页免登录可直接试练**；注册后**所有免费课程包永久完整免费学（不限时、不限答题次数）**，会员课默认免费试学前 2 课，符合条件的新账号可**免绑卡领 3 天 Pro+ 全功能体验会员**（到期自动结束，绝不暗扣费） |
 
-> **说明**：本仓库 `Earthworm` 继续按 `AGPL-3.0` 开放自托管；**句乐部**（国内站 https://julebu.co ，北京句乐部科技有限公司运营 · 国际站 https://julebu.ai ，Julebu Labs, LLC 运营）是原作者团队完全独立重写并运营的商业化闭源在线平台（Freemium，非免费开源镜像）。国内站与国际站账号及会员互不通用。
+| 官方站点（两站均为中文界面，账号与会员互不通用） | 现成课程包规模 | Pro 标准价（纯刷课 + 100次/天口语评测） | Pro+ 标准价（含编辑端做课 + AI 私教 + 1,000次/天口语评测） |
+| --- | --- | --- | --- |
+| **国内站 [julebu.co](https://julebu.co/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=intro)** · [人民币套餐详情](https://julebu.co/docs/plans/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans) | **1,000+ 套** | **¥25 / 月 · ¥228 / 年**（季付 ¥69） | **¥45 / 月 · ¥399 / 年**（季付 ¥119 · 永久 ¥1,999） |
+| **国际站 [julebu.ai](https://julebu.ai/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=intro)** · [Stripe 美元套餐详情](https://julebu.ai/docs/plans/?utm_source=github&utm_medium=readme_zh&utm_campaign=earthworm&utm_content=plans) | **已上架 260+ 套** | **$7.99 / 月 · $59.99 / 年**（季付 $19.99） | **$14.99 / 月 · $109.99 / 年**（季付 $35.99 · 永久 $299.99） |
+
+> **关系与合规说明**：想要研究源码或自托管折腾，本仓库 `Earthworm` 继续按 `AGPL-3.0` 开源开放；**句乐部**（国内站 https://julebu.co ，北京句乐部科技有限公司运营 · 国际站 https://julebu.ai ，Julebu Labs, LLC 运营）是原作者阿崔团队完全独立重写并运营的商业化闭源在线平台（Freemium，非免费开源镜像；国际站领 3 天体验需账号带邮箱，活动与首开优惠以各自套餐页实际显示为准）。
 
 ## 🚀 如何开始？
 
